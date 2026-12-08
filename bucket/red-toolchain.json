@@ -1,13 +1,13 @@
 {
-    "version": "05dec26",
+    "version": "08dec26",
     "description": "Programming language inspired by Rebol. Encapper for Red + Red/System compiler",
     "homepage": "https://www.red-lang.org",
     "license": {
         "identifier": "BSD-3-Clause,BSL-1.0",
         "url": "https://github.com/red/red#license"
     },
-    "url": "https://static.red-lang.org/dl/auto/win/red-toolchain-05dec26-1289e7d4d.exe#/red-toolchain.exe",
-    "hash": "d9598f86107e7d43cb8b4291d39cd241ff1fe77c8315a94a759aa03bbf2c1996",
+    "url": "https://static.red-lang.org/dl/auto/win/red-toolchain-08dec26-e0aa5f968.exe#/red-toolchain.exe",
+    "hash": "5aa2bc951662f422d07e35f16c3e89b691aac3f983188939ed24d726090e5e1a",
     "bin": "red-toolchain.exe",
     "checkver": {
         "url": "https://static.red-lang.org/dl/auto/win/history.html",
